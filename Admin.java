@@ -1,0 +1,16 @@
+package com.mycompany.bank_management_system;
+
+
+public class Admin {
+    private String username;
+    private String password;
+    public Admin(String username, String password) 
+    {
+        this.username = username;
+        this.password = password;
+    }
+    public boolean login(String username, String password) 
+    {
+        return this.username.equals(username) && this.password.equals(password);
+    }
+}
